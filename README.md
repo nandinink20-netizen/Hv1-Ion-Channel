@@ -1,5 +1,1 @@
 # Hv1-Ion-Channel
-**Structure Guided Discovery of a Novel Hv 1 Channel Inhibitor with Neuroprotective Activity.**
-
-HTS08224 was identified as a novel Hv1 channel inhibitor through an integrated computational and experimental approach, exhibiting an IC₅₀ of 1.91 ± 0.6 μM. Molecular simulations suggest that it disrupts transmembrane helix orientation and channel hydration, potentially interfering with proton permeation. HTS08224 attenuated Aβ₄₂-induced microglial activation and ROS production, while microglial conditioned medium protected neurons from oxidative stress and calcium dysregulation and preserved synaptic proteins. 
-The study relies primarily on in vitro models and lacks in vivo validation, comprehensive target-selectivity profiling and genetic confirmation of Hv1 dependence. The precise binding site and mechanism of inhibition remain experimentally unverified. Potential HTS08224 and Aβ₄₂ carryover in conditioned-medium experiments, limited neuronal functional assessment, and the absence of direct comparisons with established Hv1 inhibitors also warrant further investigation.
